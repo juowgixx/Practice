@@ -1,1 +1,1 @@
-miss ko na sya
+public stati
